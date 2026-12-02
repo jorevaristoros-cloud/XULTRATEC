@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Consulta los canales de ejemplo y prueba el formulario de contacto del proyecto académico UltraTec Perú.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#100f18">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Contacto | UltraTec Perú">
+  <meta property="og:description" content="Consulta los canales de ejemplo y prueba el formulario de contacto del proyecto académico UltraTec Perú.">
+  <title>Contacto | UltraTec Perú</title>
+  <link rel="icon" href="assets/simbolo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="catalogo.js" defer></script>
+  <script src="tienda.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="UltraTec, inicio"><img src="assets/logo-ultratec.svg" alt="UltraTec" width="174" height="36"></a>
+      <button class="icon-button menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navegacion" data-menu><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <nav id="navegacion" class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+<a href="catalogo.html">Catálogo</a>
+<a href="nosotros.html">Quiénes somos</a>
+<a href="contacto.html" aria-current="page">Contacto</a>
+      </nav>
+      <button class="cart-trigger" type="button" data-open-cart aria-label="Abrir carrito, 0 unidades" aria-haspopup="dialog">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1.5 12h-17L5 8Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg> <span class="cart-label">Carrito</span><span class="cart-count" data-cart-count aria-hidden="true">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="page-hero"><div class="shell">
+      <p class="eyebrow"><span></span> Atención</p>
+      <h1>Hablemos de <em>tecnología</em></h1>
+      <p>Usa el formulario de práctica si tienes una consulta sobre un modelo, sus características o el carrito.</p>
+    </div></section>
+    <section class="shell section contact-section" aria-label="Canales de contacto">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2>Contacto</h2>
+          <address>
+            <div class="contact-item"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></svg><div><strong>Ubicación</strong><span>Lima, Perú</span></div></div>
+            <div class="contact-item" id="whatsapp"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 11.8a8.5 8.5 0 0 1-12.4 7.6L4 20.5l1.1-4.1a8.5 8.5 0 1 1 15.5-4.6Z"/><path d="M9 8c-2.3 2.2 3.6 8 5.8 6.4l1.1-1-2.6-1.3-.9 1c-1.1-.5-2-1.5-2.5-2.5l.8-.8L9.5 7.5Z"/></svg><div><strong>WhatsApp ficticio</strong><span>+51 900 000 000</span></div></div>
+            <div class="contact-item"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.8 6 8.2 7 8.2-7"/></svg><div><strong>Correo de ejemplo</strong><span>hola@ultratec.example</span></div></div>
+          </address>
+          <p class="muted"></p>
+        </div>
+        <form class="contact-form" method="post" data-contact-form>
+          <h2>Escribe tu consulta</h2>
+          <p class="muted">Completa los tres campos para simular el envío.</p>
+          <div class="form-field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" autocomplete="name" minlength="2" maxlength="80" required aria-describedby="error-nombre">
+            <p class="field-error" id="error-nombre" hidden></p>
+          </div>
+          <div class="form-field">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" maxlength="120" pattern="[^\s@]+@[^\s@]+\.[^\s@]+" required aria-describedby="error-correo">
+            <p class="field-error" id="error-correo" hidden></p>
+          </div>
+          <div class="form-field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" minlength="5" maxlength="600" required aria-describedby="ayuda-mensaje error-mensaje"></textarea>
+            <p class="field-hint" id="ayuda-mensaje">De 5 a 600 caracteres.</p>
+            <p class="field-error" id="error-mensaje" hidden></p>
+          </div>
+          <button class="button primary" type="submit" disabled>Enviar</button>
+          <p class="form-status" role="status" data-form-status></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="UltraTec, inicio"><img src="assets/logo-ultratec.svg" alt="UltraTec" width="174" height="36" loading="lazy"></a>
+        <p>Smartphones para jugar, crear y estar siempre conectado.</p>
+      </div>
+      <nav aria-label="Navegación del pie de página">
+        <h2>Explora</h2>
+        <a href="index.html">Inicio</a>
+<a href="catalogo.html">Catálogo</a>
+<a href="nosotros.html">Quiénes somos</a>
+<a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="footer-socials">
+        <h2>Redes y contacto</h2>
+        <ul class="social-list">
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (plataforma)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.5"/><path d="M17.2 6.8h.01"/></svg></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (plataforma)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.6 20v-6.9h2.3l.4-2.6h-2.7V8.8c0-.8.2-1.4 1.4-1.4h1.5V5.1a19 19 0 0 0-2-.1c-2.2 0-3.7 1.3-3.7 3.7v1.8H9.5v2.6h2.3V20"/></svg></a></li>
+          <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok (plataforma)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4v10.5a4 4 0 1 1-4-4M14 4c.4 2.3 1.9 4 4.5 4.5"/></svg></a></li>
+          <li><a href="contacto.html#whatsapp" aria-label="WhatsApp ficticio de UltraTec"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 11.8a8.5 8.5 0 0 1-12.4 7.6L4 20.5l1.1-4.1a8.5 8.5 0 1 1 15.5-4.6Z"/><path d="M9 8c-2.3 2.2 3.6 8 5.8 6.4l1.1-1-2.6-1.3-.9 1c-1.1-.5-2-1.5-2.5-2.5l.8-.8L9.5 7.5Z"/></svg></a></li>
+        </ul>
+        <a class="footer-contact" href="contacto.html#whatsapp">WhatsApp · +51 900 000 000</a>
+      </div>
+    </div>
+    <div class="shell footer-bottom"><small>© 2026 UltraTec Perú</small><small>Proyecto académico · Precios referenciales en soles</small></div>
+  </footer>
+
+  <dialog class="product-dialog" id="ficha" aria-labelledby="ficha-titulo">
+    <button type="button" class="icon-button dialog-close" aria-label="Cerrar ficha" data-close-dialog><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    <div data-product-detail></div>
+  </dialog>
+  <dialog class="cart-dialog" id="carrito" aria-labelledby="carrito-titulo">
+    <div class="cart-panel">
+      <header class="cart-header">
+        <div><h2 id="carrito-titulo">Tu carrito</h2><p data-cart-summary></p></div>
+        <button type="button" class="icon-button" aria-label="Cerrar carrito" data-close-dialog><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      </header>
+      <div class="cart-body" data-cart-body></div>
+      <div class="cart-footer" data-cart-footer hidden>
+        <div class="cart-total"><span>Subtotal</span><strong data-cart-total></strong></div>
+        <button class="button primary" type="button" data-simulate>Simular pedido</button>
+        <p class="muted">Demostración académica. No se realizan cobros.</p>
+      </div>
+    </div>
+  </dialog>
+  <p class="toast" role="status" data-toast></p>
+</body>
+</html>
